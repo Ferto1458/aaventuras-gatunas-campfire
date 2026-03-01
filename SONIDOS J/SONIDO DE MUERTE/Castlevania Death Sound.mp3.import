@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://nb1xkkjnyk6q"
+path="res://.godot/imported/Castlevania Death Sound.mp3-1ba87236c262e64a38c7aeb69b76611d.mp3str"
+
+[deps]
+
+source_file="res://SONIDOS J/SONIDO DE MUERTE/Castlevania Death Sound.mp3"
+dest_files=["res://.godot/imported/Castlevania Death Sound.mp3-1ba87236c262e64a38c7aeb69b76611d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://fkvsoyglywcx"
+path="res://.godot/imported/tramp963-waterfall-sounds-259625.mp3-ebd97498b3a88d735764442566d99ec9.mp3str"
+
+[deps]
+
+source_file="res://SONIDOS J/SONIDO CASCADA/tramp963-waterfall-sounds-259625.mp3"
+dest_files=["res://.godot/imported/tramp963-waterfall-sounds-259625.mp3-ebd97498b3a88d735764442566d99ec9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

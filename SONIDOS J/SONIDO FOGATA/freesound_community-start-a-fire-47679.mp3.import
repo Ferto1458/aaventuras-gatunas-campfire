@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://s6fu6v0v11y0"
+path="res://.godot/imported/freesound_community-start-a-fire-47679.mp3-422bbe0918315cce27782aa15b95e2f7.mp3str"
+
+[deps]
+
+source_file="res://SONIDOS J/SONIDO FOGATA/freesound_community-start-a-fire-47679.mp3"
+dest_files=["res://.godot/imported/freesound_community-start-a-fire-47679.mp3-422bbe0918315cce27782aa15b95e2f7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

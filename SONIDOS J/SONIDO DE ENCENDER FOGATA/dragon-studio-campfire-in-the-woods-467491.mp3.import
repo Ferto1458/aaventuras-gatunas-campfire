@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b73yxvxn6ofl7"
+path="res://.godot/imported/dragon-studio-campfire-in-the-woods-467491.mp3-eb1f8b7c55f02109bf42791f979c88d7.mp3str"
+
+[deps]
+
+source_file="res://SONIDOS J/SONIDO DE ENCENDER FOGATA/dragon-studio-campfire-in-the-woods-467491.mp3"
+dest_files=["res://.godot/imported/dragon-studio-campfire-in-the-woods-467491.mp3-eb1f8b7c55f02109bf42791f979c88d7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

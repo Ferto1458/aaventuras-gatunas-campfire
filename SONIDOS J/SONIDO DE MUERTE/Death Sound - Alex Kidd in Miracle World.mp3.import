@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cnf2hgm745yd2"
+path="res://.godot/imported/Death Sound - Alex Kidd in Miracle World.mp3-22ccdf1db494497de17f9d995cc46d9a.mp3str"
+
+[deps]
+
+source_file="res://SONIDOS J/SONIDO DE MUERTE/Death Sound - Alex Kidd in Miracle World.mp3"
+dest_files=["res://.godot/imported/Death Sound - Alex Kidd in Miracle World.mp3-22ccdf1db494497de17f9d995cc46d9a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

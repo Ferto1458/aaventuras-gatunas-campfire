@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d0o1is3phgjvp"
+path="res://.godot/imported/freesound_community-ambient-game-67014.mp3-65cb3bfb2e8989013fc2d5f9013f231f.mp3str"
+
+[deps]
+
+source_file="res://SONIDOS J/sonido ambiente/freesound_community-ambient-game-67014.mp3"
+dest_files=["res://.godot/imported/freesound_community-ambient-game-67014.mp3-65cb3bfb2e8989013fc2d5f9013f231f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

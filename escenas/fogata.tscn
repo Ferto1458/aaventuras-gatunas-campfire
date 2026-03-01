@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://cunldkqhbi3ap"]
+
+[ext_resource type="Script" uid="uid://dpfsc647m7q61" path="res://area_2d.gd" id="1_mokyy"]
+[ext_resource type="Texture2D" uid="uid://das7xqh12xntm" path="res://recursos/sprites/pixil-frame-0 (1) (1)-Photoroom.png" id="2_lqqus"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mokyy"]
+atlas = ExtResource("2_lqqus")
+region = Rect2(0, 0, 266, 204)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c435v"]
+atlas = ExtResource("2_lqqus")
+region = Rect2(266, 0, 266, 204)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvcw7"]
+atlas = ExtResource("2_lqqus")
+region = Rect2(532, 0, 266, 204)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hqghx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mokyy")
+}],
+"loop": true,
+"name": &"apagado",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c435v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uvcw7")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[node name="Area2D" type="Area2D" unique_id=1964435930]
+script = ExtResource("1_mokyy")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=173881319]
+position = Vector2(16.46875, -14.062501)
+scale = Vector2(0.22203949, 0.22487745)
+sprite_frames = SubResource("SpriteFrames_hqghx")
+animation = &"apagado"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ckra2hg2qxl6y"
+path="res://.godot/imported/freesound_community-sfx_jump_07-80241.mp3-eb3bbab562638fb7091c0c4ed00ff638.mp3str"
+
+[deps]
+
+source_file="res://SONIDOS J/SALTO/freesound_community-sfx_jump_07-80241.mp3"
+dest_files=["res://.godot/imported/freesound_community-sfx_jump_07-80241.mp3-eb3bbab562638fb7091c0c4ed00ff638.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

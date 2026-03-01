@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b3yj8k84m7xv8"]
+
+[ext_resource type="Texture2D" uid="uid://pvydl5ebh61r" path="res://recursos/fourSeasonsPlatformer_ [tileset, version 2.0]/fourSeasonsPlatformer_ [tileset, version 2.0]/midground_/spring_.png" id="1_bon5w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v7f7r"]
+size = Vector2(48, 9.5)
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" unique_id=1663454990]
+position = Vector2(1, -2)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1280558914]
+scale = Vector2(0.9591836, 1)
+texture = ExtResource("1_bon5w")
+region_enabled = true
+region_rect = Rect2(0, 246, 49, 10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=947182406]
+shape = SubResource("RectangleShape2D_v7f7r")
+one_way_collision = true

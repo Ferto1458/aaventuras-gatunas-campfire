@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bp16164demhfn"
+path="res://.godot/imported/freesound_community-calm_game_music_1-49209.mp3-f3a37128b9e887e548e27e7d29e936f3.mp3str"
+
+[deps]
+
+source_file="res://SONIDOS J/sonido ambiente/freesound_community-calm_game_music_1-49209.mp3"
+dest_files=["res://.godot/imported/freesound_community-calm_game_music_1-49209.mp3-f3a37128b9e887e548e27e7d29e936f3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

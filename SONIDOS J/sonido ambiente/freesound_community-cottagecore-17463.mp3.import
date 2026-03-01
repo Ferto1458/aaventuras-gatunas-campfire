@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://wpyqu53n1ey0"
+path="res://.godot/imported/freesound_community-cottagecore-17463.mp3-888079ded23abc1a5a751df0560e5cc4.mp3str"
+
+[deps]
+
+source_file="res://SONIDOS J/sonido ambiente/freesound_community-cottagecore-17463.mp3"
+dest_files=["res://.godot/imported/freesound_community-cottagecore-17463.mp3-888079ded23abc1a5a751df0560e5cc4.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

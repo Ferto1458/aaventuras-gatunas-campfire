@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cpauoqjfu4b2t"
+path="res://.godot/imported/freesound_community-big_waterfallwav-14486.mp3-a1867fffb897ddd1b45bfcd00510343f.mp3str"
+
+[deps]
+
+source_file="res://SONIDOS J/SONIDO CASCADA/freesound_community-big_waterfallwav-14486.mp3"
+dest_files=["res://.godot/imported/freesound_community-big_waterfallwav-14486.mp3-a1867fffb897ddd1b45bfcd00510343f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

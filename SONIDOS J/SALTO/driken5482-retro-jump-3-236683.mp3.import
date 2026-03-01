@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://copetdsi6yxy6"
+path="res://.godot/imported/driken5482-retro-jump-3-236683.mp3-cf62cc7f6db4901d2c531a98577376b6.mp3str"
+
+[deps]
+
+source_file="res://SONIDOS J/SALTO/driken5482-retro-jump-3-236683.mp3"
+dest_files=["res://.godot/imported/driken5482-retro-jump-3-236683.mp3-cf62cc7f6db4901d2c531a98577376b6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
